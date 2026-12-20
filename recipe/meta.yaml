@@ -3,7 +3,7 @@
 
 package:
   name: r-clusterrepro
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 940d84529ff429b315cf4ad25700f93e1156ccacee7b6c38e4bdfbe2d4c6f868
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
